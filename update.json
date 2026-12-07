@@ -1,0 +1,12 @@
+{
+ "version": "1.5.3",
+ "size": 115787374,
+ "sha512": "GcQpjukJHBqWL5z8KiXdHLTOoTPvvZS4PM81uahOpSkfBCKIwSb45EJtciCDLiU+CCo4RAn3gcm1DtIGlufzcw==",
+ "parts": [
+  "setup-1.5.3.part00",
+  "setup-1.5.3.part01",
+  "setup-1.5.3.part02"
+ ],
+ "notes": "메뉴에 마우스를 올릴 때 뜨던 설명 문구를 없앴어요",
+ "date": "2026-12-07"
+}
