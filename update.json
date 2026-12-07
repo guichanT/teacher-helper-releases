@@ -1,0 +1,12 @@
+{
+ "version": "1.5.0",
+ "size": 115784888,
+ "sha512": "6kHcqBStXlrDOUn5WYslJHnhZsCvjvxr6/twsa5If5XY33EUJS7qsFJdmhfvrrPzFPvwGs47FAXnbL7hk00T/w==",
+ "parts": [
+  "setup-1.5.0.part00",
+  "setup-1.5.0.part01",
+  "setup-1.5.0.part02"
+ ],
+ "notes": "자동 업데이트 기능이 들어간 첫 버전",
+ "date": "2026-12-07"
+}
