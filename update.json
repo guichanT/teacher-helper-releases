@@ -1,0 +1,12 @@
+{
+ "version": "1.5.1",
+ "size": 115785733,
+ "sha512": "wHR6evKk7z6Qwl9jqJGrFbmhFIueXXhA0QkFD3YGi9UFwJOugJ1RD9D9D2lq+vqcEh3hWNPcpZGONxK4T6bpLg==",
+ "parts": [
+  "setup-1.5.1.part00",
+  "setup-1.5.1.part01",
+  "setup-1.5.1.part02"
+ ],
+ "notes": "바로가기에 마우스를 올리면 즐겨찾기 사이트 목록이 펼쳐져요",
+ "date": "2026-12-07"
+}
