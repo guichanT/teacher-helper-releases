@@ -1,0 +1,12 @@
+{
+ "version": "1.7.0",
+ "size": 115809519,
+ "sha512": "bI2YEpLDqmD1PvBfmacBZXX3/ajyXP701Yr8BNKQrkWIf8j1CTsSDEDxMg702BPCtKT3AWfrgd10lFqlIea0XA==",
+ "parts": [
+  "setup-1.7.0.part00",
+  "setup-1.7.0.part01",
+  "setup-1.7.0.part02"
+ ],
+ "notes": "설정에 '자료 입력' 탭이 생겼어요: 좌석표·업무분장·학급 명렬·학생 명단을 표준 엑셀 양식으로 내려받고 넣을 수 있고, 어떤 파일이든 저장 전에 표로 확인하고 고칠 수 있어요",
+ "date": "2026-12-11"
+}
