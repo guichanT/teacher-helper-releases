@@ -1,0 +1,12 @@
+{
+ "version": "2.2.0",
+ "size": 117884283,
+ "sha512": "dciE3AyuIzn9JJQROEx9Gl69zAI2dSyIAKWuMJMzmt3Y8Itr14x9RL7PodpZW+HB0Y0U41mdwx5kyv6W9HXtjw==",
+ "parts": [
+  "setup-2.2.0.part00",
+  "setup-2.2.0.part01",
+  "setup-2.2.0.part02"
+ ],
+ "notes": "앱 디자인 제목줄, 다크 모드(설정 > 기본 > 화면 모드)",
+ "date": "2026-12-16"
+}
