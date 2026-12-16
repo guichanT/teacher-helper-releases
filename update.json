@@ -1,0 +1,12 @@
+{
+ "version": "2.1.0",
+ "size": 117879459,
+ "sha512": "+1IyX6orA89ianhrubVdKYY73fdibJh8Fc2al52VbIt50szA1qJmFQjshuEzvL/yKVmjeYSlytVNEUANzpeVdA==",
+ "parts": [
+  "setup-2.1.0.part00",
+  "setup-2.1.0.part01",
+  "setup-2.1.0.part02"
+ ],
+ "notes": "프로그램 전체 간결하게 정리(자료 넣기는 설정 > 자료 입력 한곳), 인수인계 노트 디자인 개선",
+ "date": "2026-12-16"
+}
