@@ -1,0 +1,12 @@
+{
+ "version": "2.0.0",
+ "size": 117878712,
+ "sha512": "rloRcpmMaB2IDOE1zF+P4x+mqKY5pFixDgP/1fvNnJkt2557CTGpPvB6V9ZjkpwJyRMLZ0HnwqFQyctBRb4fWQ==",
+ "parts": [
+  "setup-2.0.0.part00",
+  "setup-2.0.0.part01",
+  "setup-2.0.0.part02"
+ ],
+ "notes": "새 디자인(기능마다 색, Pretendard 글꼴, 부드러운 상호작용), 성적 산출: 환산점 칸 없이 최종점수, 성적 확인 탭, 점수 전체·선택 삭제",
+ "date": "2026-12-16"
+}
