@@ -1,0 +1,12 @@
+{
+ "version": "2.1.1",
+ "size": 117880102,
+ "sha512": "HKT6i60UEPJQuliqXbO2PproKOUBIf8/zBamQ706a32ZsMAQbj/A/Fson0V+Pu3SUlXUiJumT3XivzFhdDChKA==",
+ "parts": [
+  "setup-2.1.1.part00",
+  "setup-2.1.1.part01",
+  "setup-2.1.1.part02"
+ ],
+ "notes": "'업무캘린더'를 '캘린더'로, 내 업무 맨 위에 맡은 업무 이름, 인수인계 제목에 업무 이름",
+ "date": "2026-12-16"
+}
