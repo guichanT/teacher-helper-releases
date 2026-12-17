@@ -1,0 +1,13 @@
+{
+ "version": "2.3.0",
+ "size": 117887691,
+ "sha512": "RToDZpgpijdS+vgb0MEQWApv5GptkLstulLMLxMjEEVZww71N6w51/Ef7csQgr5pV7V1VqXM2Dz1mvIHuWRTyA==",
+ "parts": [
+  "setup-2.3.0.part00",
+  "setup-2.3.0.part01",
+  "setup-2.3.0.part02"
+ ],
+ "notes": "창 닫기·열기 움직임, PDF 순서 바꾸기, 합치기·나누기에 한글 파일 바로 넣기, 담임 PIN 대신 윈도우 계정 암호화·백업 비밀번호, 화면 간결화, 업데이트 서명 확인",
+ "date": "2026-12-17",
+ "sig": "MIS1EV9KZBnGg7UKfww2OWAok3T88cDERwts8JpVTSTv1fgflotts2xzhkEGWlMdlUpQerN/TAHLLfQImgcQBQ=="
+}
